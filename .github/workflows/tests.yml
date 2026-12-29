@@ -34,3 +34,9 @@ jobs:
         env:
           PYTHONPATH: src:.
         run: python scripts/generate_release.py --output /tmp/rsc-release
+      - name: Reproduce signed-history certificate
+        env:
+          PYTHONPATH: src:.
+        run: |
+          python -B -m rsc_examples.signed_history > /tmp/signed-history.json
+          diff -u docs/SIGNED_HISTORY_CERTIFICATE.json /tmp/signed-history.json
