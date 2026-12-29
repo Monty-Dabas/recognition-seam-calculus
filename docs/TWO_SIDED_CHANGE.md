@@ -32,6 +32,10 @@ On an admitted nonvanishing continuous closed scalar loop, multiply by any posit
 
 For I(n)=-mu(n) and n=p^a m with p∤m, a≥2, the two possibly nonzero convolution contributions are I(m)log p and I(pm)log p=-I(m)log p. They cancel as scalars while retaining distinct prime-power source IDs; when m is squarefree each absolute mass is log p. For n=12,p=2 the contributions +log 2 and -log 2 balance when both k=2 and k=1 are admitted. At cutoff X=2 only k=1 is admitted and the residue is -log 2. This is actual arithmetic rather than a model phase loop. The precise all-n truncation law is TCM-4; it does not equate prime arithmetic memory with the positive RPT spectral radial defect.
 
+## Exact actual sector refinement
+
+The [TCM-6 arithmetic cut-cube construction](https://github.com/Parveen117/Publications/blob/54393ba33e8de6af08a0e32e189bfd9971c39961/papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md#tcm-6--actual-divisibility-cut-cube-and-unnormalized-signed-refinement) removes the need to model divisibility sectors artificially. On the actual Möbius-weighted divisibility cube, the old unnormalized sign coefficient C_T is preserved when the next prime q splits every old sector. The new interaction is C_(T union q)=-(Iop+A_q)(Iop-A_q)^(-1) C_T with A_q a causal log-q shift of weight 1/q. Its inverse sum terminates pointwise at finite cutoff. Thus the four-sector mixing law has an exact arithmetic source adapter; it does not imply vanishing new interactions or RPT radial neutrality.
+
 ## Scope
 
-These are exact written identities and negative controls, not a new executable replay. The package's frozen software examples and SH-1 certificate remain unchanged. The two-sided and cut-cube composition provide a route for later prime-sector recognition, but the requisite source-faithful adapter, all-depth estimates and RH remain open.
+These are exact written identities and negative controls, not a new executable replay. The package's frozen software examples and SH-1 certificate remain unchanged. The two-sided and cut-cube composition provide a route for later prime-sector recognition, but the requisite faithful arithmetic-to-radial adapter, all-depth estimates and RH remain open.
