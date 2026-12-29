@@ -1,6 +1,8 @@
 # Recognition-Seam Calculus
 
 <!-- latest-research-navigation:start -->
+**[Signed reduced-history completion, SH-1](docs/SIGNED_HISTORY.md)** — two independent loops can return with identical winding and orientation yet different reduced paths. New bounded reversible memory realization: 36 exact profiles, 16,116 valid directed transitions, and a sharp 247-label alphabet (8 auxiliary bits) for two loops at horizon five. `PYTHONPATH=src python -B -m rsc_examples.signed_history`. The archived v0.1.0 examples remain unchanged.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
