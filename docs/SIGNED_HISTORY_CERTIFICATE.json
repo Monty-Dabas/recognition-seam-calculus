@@ -1,0 +1,497 @@
+{
+  "cases": [
+    {
+      "horizon": 0,
+      "in_ball_directed_edges": 0,
+      "minimum_auxiliary_labels": 1,
+      "minimum_binary_bits": 0,
+      "negative_words": 0,
+      "positive_words": 1,
+      "signs": [
+        1
+      ],
+      "total_carrier": 2
+    },
+    {
+      "horizon": 1,
+      "in_ball_directed_edges": 4,
+      "minimum_auxiliary_labels": 3,
+      "minimum_binary_bits": 2,
+      "negative_words": 0,
+      "positive_words": 3,
+      "signs": [
+        1
+      ],
+      "total_carrier": 6
+    },
+    {
+      "horizon": 2,
+      "in_ball_directed_edges": 8,
+      "minimum_auxiliary_labels": 5,
+      "minimum_binary_bits": 3,
+      "negative_words": 0,
+      "positive_words": 5,
+      "signs": [
+        1
+      ],
+      "total_carrier": 10
+    },
+    {
+      "horizon": 3,
+      "in_ball_directed_edges": 12,
+      "minimum_auxiliary_labels": 7,
+      "minimum_binary_bits": 3,
+      "negative_words": 0,
+      "positive_words": 7,
+      "signs": [
+        1
+      ],
+      "total_carrier": 14
+    },
+    {
+      "horizon": 4,
+      "in_ball_directed_edges": 16,
+      "minimum_auxiliary_labels": 9,
+      "minimum_binary_bits": 4,
+      "negative_words": 0,
+      "positive_words": 9,
+      "signs": [
+        1
+      ],
+      "total_carrier": 18
+    },
+    {
+      "horizon": 5,
+      "in_ball_directed_edges": 20,
+      "minimum_auxiliary_labels": 11,
+      "minimum_binary_bits": 4,
+      "negative_words": 0,
+      "positive_words": 11,
+      "signs": [
+        1
+      ],
+      "total_carrier": 22
+    },
+    {
+      "horizon": 0,
+      "in_ball_directed_edges": 0,
+      "minimum_auxiliary_labels": 1,
+      "minimum_binary_bits": 0,
+      "negative_words": 0,
+      "positive_words": 1,
+      "signs": [
+        -1
+      ],
+      "total_carrier": 2
+    },
+    {
+      "horizon": 1,
+      "in_ball_directed_edges": 4,
+      "minimum_auxiliary_labels": 2,
+      "minimum_binary_bits": 1,
+      "negative_words": 2,
+      "positive_words": 1,
+      "signs": [
+        -1
+      ],
+      "total_carrier": 4
+    },
+    {
+      "horizon": 2,
+      "in_ball_directed_edges": 8,
+      "minimum_auxiliary_labels": 3,
+      "minimum_binary_bits": 2,
+      "negative_words": 2,
+      "positive_words": 3,
+      "signs": [
+        -1
+      ],
+      "total_carrier": 6
+    },
+    {
+      "horizon": 3,
+      "in_ball_directed_edges": 12,
+      "minimum_auxiliary_labels": 4,
+      "minimum_binary_bits": 2,
+      "negative_words": 4,
+      "positive_words": 3,
+      "signs": [
+        -1
+      ],
+      "total_carrier": 8
+    },
+    {
+      "horizon": 4,
+      "in_ball_directed_edges": 16,
+      "minimum_auxiliary_labels": 5,
+      "minimum_binary_bits": 3,
+      "negative_words": 4,
+      "positive_words": 5,
+      "signs": [
+        -1
+      ],
+      "total_carrier": 10
+    },
+    {
+      "horizon": 5,
+      "in_ball_directed_edges": 20,
+      "minimum_auxiliary_labels": 6,
+      "minimum_binary_bits": 3,
+      "negative_words": 6,
+      "positive_words": 5,
+      "signs": [
+        -1
+      ],
+      "total_carrier": 12
+    },
+    {
+      "horizon": 0,
+      "in_ball_directed_edges": 0,
+      "minimum_auxiliary_labels": 1,
+      "minimum_binary_bits": 0,
+      "negative_words": 0,
+      "positive_words": 1,
+      "signs": [
+        1,
+        -1
+      ],
+      "total_carrier": 2
+    },
+    {
+      "horizon": 1,
+      "in_ball_directed_edges": 8,
+      "minimum_auxiliary_labels": 3,
+      "minimum_binary_bits": 2,
+      "negative_words": 2,
+      "positive_words": 3,
+      "signs": [
+        1,
+        -1
+      ],
+      "total_carrier": 6
+    },
+    {
+      "horizon": 2,
+      "in_ball_directed_edges": 32,
+      "minimum_auxiliary_labels": 10,
+      "minimum_binary_bits": 4,
+      "negative_words": 10,
+      "positive_words": 7,
+      "signs": [
+        1,
+        -1
+      ],
+      "total_carrier": 20
+    },
+    {
+      "horizon": 3,
+      "in_ball_directed_edges": 104,
+      "minimum_auxiliary_labels": 28,
+      "minimum_binary_bits": 5,
+      "negative_words": 28,
+      "positive_words": 25,
+      "signs": [
+        1,
+        -1
+      ],
+      "total_carrier": 56
+    },
+    {
+      "horizon": 4,
+      "in_ball_directed_edges": 320,
+      "minimum_auxiliary_labels": 85,
+      "minimum_binary_bits": 7,
+      "negative_words": 76,
+      "positive_words": 85,
+      "signs": [
+        1,
+        -1
+      ],
+      "total_carrier": 170
+    },
+    {
+      "horizon": 5,
+      "in_ball_directed_edges": 968,
+      "minimum_auxiliary_labels": 247,
+      "minimum_binary_bits": 8,
+      "negative_words": 238,
+      "positive_words": 247,
+      "signs": [
+        1,
+        -1
+      ],
+      "total_carrier": 494
+    },
+    {
+      "horizon": 0,
+      "in_ball_directed_edges": 0,
+      "minimum_auxiliary_labels": 1,
+      "minimum_binary_bits": 0,
+      "negative_words": 0,
+      "positive_words": 1,
+      "signs": [
+        -1,
+        -1
+      ],
+      "total_carrier": 2
+    },
+    {
+      "horizon": 1,
+      "in_ball_directed_edges": 8,
+      "minimum_auxiliary_labels": 4,
+      "minimum_binary_bits": 2,
+      "negative_words": 4,
+      "positive_words": 1,
+      "signs": [
+        -1,
+        -1
+      ],
+      "total_carrier": 8
+    },
+    {
+      "horizon": 2,
+      "in_ball_directed_edges": 32,
+      "minimum_auxiliary_labels": 13,
+      "minimum_binary_bits": 4,
+      "negative_words": 4,
+      "positive_words": 13,
+      "signs": [
+        -1,
+        -1
+      ],
+      "total_carrier": 26
+    },
+    {
+      "horizon": 3,
+      "in_ball_directed_edges": 104,
+      "minimum_auxiliary_labels": 40,
+      "minimum_binary_bits": 6,
+      "negative_words": 40,
+      "positive_words": 13,
+      "signs": [
+        -1,
+        -1
+      ],
+      "total_carrier": 80
+    },
+    {
+      "horizon": 4,
+      "in_ball_directed_edges": 320,
+      "minimum_auxiliary_labels": 121,
+      "minimum_binary_bits": 7,
+      "negative_words": 40,
+      "positive_words": 121,
+      "signs": [
+        -1,
+        -1
+      ],
+      "total_carrier": 242
+    },
+    {
+      "horizon": 5,
+      "in_ball_directed_edges": 968,
+      "minimum_auxiliary_labels": 364,
+      "minimum_binary_bits": 9,
+      "negative_words": 364,
+      "positive_words": 121,
+      "signs": [
+        -1,
+        -1
+      ],
+      "total_carrier": 728
+    },
+    {
+      "horizon": 0,
+      "in_ball_directed_edges": 0,
+      "minimum_auxiliary_labels": 1,
+      "minimum_binary_bits": 0,
+      "negative_words": 0,
+      "positive_words": 1,
+      "signs": [
+        1,
+        1
+      ],
+      "total_carrier": 2
+    },
+    {
+      "horizon": 1,
+      "in_ball_directed_edges": 8,
+      "minimum_auxiliary_labels": 5,
+      "minimum_binary_bits": 3,
+      "negative_words": 0,
+      "positive_words": 5,
+      "signs": [
+        1,
+        1
+      ],
+      "total_carrier": 10
+    },
+    {
+      "horizon": 2,
+      "in_ball_directed_edges": 32,
+      "minimum_auxiliary_labels": 17,
+      "minimum_binary_bits": 5,
+      "negative_words": 0,
+      "positive_words": 17,
+      "signs": [
+        1,
+        1
+      ],
+      "total_carrier": 34
+    },
+    {
+      "horizon": 3,
+      "in_ball_directed_edges": 104,
+      "minimum_auxiliary_labels": 53,
+      "minimum_binary_bits": 6,
+      "negative_words": 0,
+      "positive_words": 53,
+      "signs": [
+        1,
+        1
+      ],
+      "total_carrier": 106
+    },
+    {
+      "horizon": 4,
+      "in_ball_directed_edges": 320,
+      "minimum_auxiliary_labels": 161,
+      "minimum_binary_bits": 8,
+      "negative_words": 0,
+      "positive_words": 161,
+      "signs": [
+        1,
+        1
+      ],
+      "total_carrier": 322
+    },
+    {
+      "horizon": 5,
+      "in_ball_directed_edges": 968,
+      "minimum_auxiliary_labels": 485,
+      "minimum_binary_bits": 9,
+      "negative_words": 0,
+      "positive_words": 485,
+      "signs": [
+        1,
+        1
+      ],
+      "total_carrier": 970
+    },
+    {
+      "horizon": 0,
+      "in_ball_directed_edges": 0,
+      "minimum_auxiliary_labels": 1,
+      "minimum_binary_bits": 0,
+      "negative_words": 0,
+      "positive_words": 1,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "total_carrier": 2
+    },
+    {
+      "horizon": 1,
+      "in_ball_directed_edges": 12,
+      "minimum_auxiliary_labels": 5,
+      "minimum_binary_bits": 3,
+      "negative_words": 2,
+      "positive_words": 5,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "total_carrier": 10
+    },
+    {
+      "horizon": 2,
+      "in_ball_directed_edges": 72,
+      "minimum_auxiliary_labels": 19,
+      "minimum_binary_bits": 5,
+      "negative_words": 18,
+      "positive_words": 19,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "total_carrier": 38
+    },
+    {
+      "horizon": 3,
+      "in_ball_directed_edges": 372,
+      "minimum_auxiliary_labels": 100,
+      "minimum_binary_bits": 7,
+      "negative_words": 100,
+      "positive_words": 87,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "total_carrier": 200
+    },
+    {
+      "horizon": 4,
+      "in_ball_directed_edges": 1872,
+      "minimum_auxiliary_labels": 484,
+      "minimum_binary_bits": 9,
+      "negative_words": 484,
+      "positive_words": 453,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "total_carrier": 968
+    },
+    {
+      "horizon": 5,
+      "in_ball_directed_edges": 9372,
+      "minimum_auxiliary_labels": 2345,
+      "minimum_binary_bits": 12,
+      "negative_words": 2342,
+      "positive_words": 2345,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "total_carrier": 4690
+    }
+  ],
+  "commutator_collision": {
+    "distinct_completed_states": [
+      [
+        1,
+        64
+      ],
+      [
+        1,
+        76
+      ]
+    ],
+    "orientation": 1,
+    "winding": [
+      0,
+      0
+    ],
+    "words": [
+      [
+        1,
+        2,
+        -1,
+        -2
+      ],
+      [
+        2,
+        1,
+        -2,
+        -1
+      ]
+    ]
+  }
+}
