@@ -3,6 +3,14 @@
 <!-- latest-research-navigation:start -->
 **[Signed reduced-history completion, SH-1](docs/SIGNED_HISTORY.md)** — two independent loops can return with identical winding and orientation yet different reduced paths. New bounded reversible memory realization: 36 exact profiles, 16,116 valid directed transitions, and a sharp 247-label alphabet (8 auxiliary bits) for two loops at horizon five. `PYTHONPATH=src python -B -m rsc_examples.signed_history`. The archived v0.1.0 examples remain unchanged.
 
+<!-- application-interpretation:start -->
+**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in constructive seam calculus and reversible memory. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+
+**Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. An endpoint, winding and orientation are observations of a path; different reduced histories can have all three in common. Recognition completion asks what extra state is required to distinguish the admissible histories, rather than assuming an endpoint uniquely encodes them.
+
+**Logical causality and evidence.** Logical causality means that an admissible recognition or proof transition depends on its required prior distinctions and evidence; this need not assume a physical clock. [SH-1](docs/SIGNED_HISTORY.md) gives an exact finite realization and sharp auxiliary memory bound under its stated horizon and generators. Its causal order is the dependency of legal transitions, not an emitted physical clock; reduced histories are not arbitrary literal histories. Exact proofs and executable certificates establish the stated mathematical or computational claims; empirical validation is a separate gate.
+<!-- application-interpretation:end -->
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
