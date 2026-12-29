@@ -1,6 +1,10 @@
 # Recognition-Seam Calculus
 
 <!-- latest-research-navigation:start -->
+**[Central calculus collection](https://github.com/Parveen117/Recognition-Kernel-Framework/tree/bb47346aaf1ccea3efda86e06f427f1e4d93fc3a/calculus).** Eleven public calculus families/subfamilies, the RRC parent language, latest prime-sector draft extension, and associated EMK geometry/topology, with revision-pinned canonical source links.
+
+**[Two-sided seam change and sector interaction](docs/TWO_SIDED_CHANGE.md)** — exact paired composition with the retained product term, lossless four-sector inversion, winding/radial separation and actual Möbius prime-power cancellation controls. Written derivation; existing SH-1 replay unchanged.
+
 **[Signed reduced-history completion, SH-1](docs/SIGNED_HISTORY.md)** — two independent loops can return with identical winding and orientation yet different reduced paths. New bounded reversible memory realization: 36 exact profiles, 16,116 valid directed transitions, and a sharp 247-label alphabet (8 auxiliary bits) for two loops at horizon five. `PYTHONPATH=src python -B -m rsc_examples.signed_history`. The archived v0.1.0 examples remain unchanged.
 
 <!-- application-interpretation:start -->
