@@ -1,10 +1,22 @@
 # Recognition-Seam Calculus
 
 <!-- latest-research-navigation:start -->
+<!-- calculus-status:start -->
+> **Repository status — LEGACY / OUTDATED AS A CURRENT CALCULUS ENTRY POINT (30 December 2026).**
+>
+> This standalone repository is retained for historical reproducibility of the early Recognition-Seam Calculus release and its subsequent finite SH-1 transfer. Its results, source code and frozen certificates remain available, but this repository is not the complete or current calculus source. Do not treat its scope as the limit of the Recognition Kernel Framework.
+>
+> **For the current mathematical development, start with:**
+> - [Publications — mathematical foundation, theorems and proofs](https://github.com/Monty-Dabas/Publications/blob/main/MATHEMATICAL_FOUNDATION.md), including [SH-1: signed seam history](https://github.com/Monty-Dabas/Publications/blob/main/papers/signed-seam-history/THEOREM.md).
+> - [Recognition Kernel Framework — consolidated calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/main/calculus), including [clock-free seam cut calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/theorum/24_clock_free_recognition_seam_cut_calculus.md), [recognition-dependent tensor calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/05-emk-vector-tensor/RECOGNITION_DEPENDENT_TENSORS.md), [complementary recognition and first returns](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/04-emk-connection/COMPLEMENTARY_RECOGNITION_RETURNS.md) and [intrinsic memory-dependent calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/04-emk-connection/INTRINSIC_MEMORY_CALCULUS.md).
+>
+> **For cloners and AI reviewers:** obtain the current heads of both repositories above before evaluating the calculus. Use this standalone repository only when reproducing or citing its specific historical and bounded examples. No historical results are withdrawn by this navigation notice.
+<!-- calculus-status:end -->
+
 **[Signed reduced-history completion, SH-1](docs/SIGNED_HISTORY.md)** — two independent loops can return with identical winding and orientation yet different reduced paths. New bounded reversible memory realization: 36 exact profiles, 16,116 valid directed transitions, and a sharp 247-label alphabet (8 auxiliary bits) for two loops at horizon five. `PYTHONPATH=src python -B -m rsc_examples.signed_history`. The archived v0.1.0 examples remain unchanged.
 
 <!-- application-interpretation:start -->
-**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in constructive seam calculus and reversible memory. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+**One unified theory; this repository is a legacy finite reproducibility companion.** This repository preserves specialized constructive seam calculus and reversible-memory examples. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
 
 **Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. An endpoint, winding and orientation are observations of a path; different reduced histories can have all three in common. Recognition completion asks what extra state is required to distinguish the admissible histories, rather than assuming an endpoint uniquely encodes them.
 
